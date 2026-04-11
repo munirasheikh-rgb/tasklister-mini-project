@@ -9,6 +9,7 @@
       
 
 buildToDo(taskData)
+form.reset()
     
   })
   function buildToDo(taskData){
@@ -16,6 +17,6 @@ buildToDo(taskData)
     li.textContent = taskData
   
     taskList.appendChild(li)
-form.reset()
+
   }
 //  });
